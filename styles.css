@@ -64,3 +64,8 @@ footer.site a{color:#cfd6df;text-decoration:none;margin-left:22px}
 @media(max-width:900px){nav.main a:not(.btn){display:none}.section-name{display:none}.hero-grid,.layout,.landing-card{grid-template-columns:1fr}.grid2,.grid3,.steps{grid-template-columns:1fr}aside .card{position:static}.hero{padding:44px 0}.layout{padding-top:44px}}
 
 .logo img{height:24px;width:auto;display:block}.organizers{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.badge-img{height:48px;width:auto;max-width:100%}.chip-img{height:28px;width:auto;vertical-align:middle}.architect-badge{height:54px;width:auto;float:right}
+.hero img.badge-img{height:40px;width:auto;max-width:220px;border-radius:10px;box-shadow:none;object-fit:contain}
+.hero img.chip-img{height:24px;width:auto;border-radius:6px;box-shadow:none}
+img.chip-img{height:24px;width:auto}
+img.architect-badge{height:44px;width:auto}
+.organizers img{flex:none}

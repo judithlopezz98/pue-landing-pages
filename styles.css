@@ -59,7 +59,7 @@ footer.site strong{color:#fff;font-size:19px}
 footer.site a{color:#cfd6df;text-decoration:none;margin-left:22px}
 .index-hero{padding:84px 0 40px}
 .landing-card{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;overflow:hidden;margin:28px 0}
-.landing-card img{width:100%;height:100%;object-fit:cover;display:block;min-height:168px;max-height:190px}
+.landing-card img{width:100%;height:100%;object-fit:cover;display:block;min-height:100%}
 .landing-card .body{padding:22px 28px}.landing-card h2{font-size:24px;line-height:1.15;margin:10px 0 8px}.landing-card .sub{margin:0 0 14px}.landing-card p{margin:0}
 @media(max-width:900px){nav.main a:not(.btn){display:none}.section-name{display:none}.hero-grid,.layout,.landing-card{grid-template-columns:1fr}.grid2,.grid3,.steps{grid-template-columns:1fr}aside .card{position:static}.hero{padding:44px 0}.layout{padding-top:44px}}
 

@@ -21,7 +21,9 @@ https://judithlopezportfolio.framer.website/work/pue-landing-pages-2021-vs-2027
 - `cloudera-tech-day/index.html` — migration to Cloudera Data Platform (CDP) webinar, technical agenda and speakers
 - `pue-talent-becas/index.html` — PUE Talent scholarships in Big Data and Cloud, available scholarships and the three-step pathway
 - `styles.css` — one shared stylesheet, no frameworks
-- `assets/` — hero images cropped from the redesign artwork
+- `assets/` — partner badges and high-quality hero photography
+
+Hero photos from Pexels, cropped to fit the layout: blue digital network by Steve A Johnson (https://www.pexels.com/photo/computer-graphics-in-color-blue-12537427/), server racks by Brett Sayles (https://www.pexels.com/photo/server-racks-on-data-center-5408005/) and team at a wooden table by fauxels (https://www.pexels.com/photo/photo-of-people-sitting-beside-wooden-table-3182762/).
 
 Each landing keeps the structure of the redesign: header with navigation, hero with chips and calls to action, main content sections, a side form, speakers or steps where they apply, and a dark footer. Layouts are responsive down to mobile.
 
